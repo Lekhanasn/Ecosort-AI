@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoSort AI</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div><h1>EcoSort AI</h1><p>AI-Powered Waste Segregation Guide</p></div><span>SDG 12</span></header>
+<main>
+<section class="card hero"><div><h2>Dispose smarter. Learn while you sort.</h2><p>Classify an item, retrieve a local rule, and receive an explainable recommendation.</p></div><strong>Project by Lekhana S N</strong></section>
+<section class="card"><h2>Analyze an item</h2>
+<form id="form"><label>Description</label><textarea id="text" rows="4" placeholder="Example: old mobile phone"></textarea>
+<label>Optional image</label><input id="image" type="file" accept="image/*"><button type="submit">Analyze with EcoSort AI</button></form>
+<div class="examples"><span>Try:</span><button type="button" class="ex" data-v="banana peel">Banana peel</button><button type="button" class="ex" data-v="plastic bottle">Plastic bottle</button><button type="button" class="ex" data-v="old mobile phone">Old mobile phone</button><button type="button" class="ex" data-v="paper notebook">Paper notebook</button></div>
+</section>
+<section id="result" class="card hidden"><div class="title-row"><div><small>AI RECOMMENDATION</small><h2 id="category">-</h2></div><b id="confidence">-</b></div>
+<div class="grid"><div><h3>Why?</h3><p id="reason"></p></div><div><h3>Recommended action</h3><p id="action"></p></div><div><h3>RAG / Local rule</h3><p><strong id="rule-title"></strong></p><p id="rule"></p><small id="source"></small></div></div>
+<div class="feedback"><span>Was this useful?</span><button type="button" data-f="correct">Yes</button><button type="button" data-f="incorrect">Not quite</button><span id="feedback"></span></div></section>
+<section class="card"><h2>IBM Bob development workflow</h2><p>The project contains a .bob folder, project context and four IBM Bob workflow prompts for development review, Responsible AI review, RAG review and testing.</p></section>
+</main><script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>

@@ -1,0 +1,54 @@
+[
+  {
+    "keywords": [
+      "banana",
+      "peel",
+      "food",
+      "fruit",
+      "vegetable",
+      "leftover",
+      "leaf",
+      "leaves",
+      "garden"
+    ],
+    "title": "Wet / Organic Waste Rule",
+    "instruction": "Use the wet/organic stream for biodegradable food and garden waste, subject to local rules.",
+    "source": "EcoSort AI demo knowledge base"
+  },
+  {
+    "keywords": [
+      "bottle",
+      "plastic bottle",
+      "paper",
+      "cardboard",
+      "newspaper",
+      "tin",
+      "can",
+      "metal",
+      "glass",
+      "box",
+      "notebook"
+    ],
+    "title": "Dry / Recyclable Waste Rule",
+    "instruction": "Use the dry/recycling stream when accepted locally and follow local preparation guidance.",
+    "source": "EcoSort AI demo knowledge base"
+  },
+  {
+    "keywords": [
+      "battery",
+      "mobile",
+      "phone",
+      "laptop",
+      "computer",
+      "charger",
+      "cable",
+      "electronic",
+      "electronics",
+      "bulb",
+      "tv"
+    ],
+    "title": "E-Waste / Special Handling Rule",
+    "instruction": "Do not place electronics or batteries in ordinary household waste. Use an authorized special/e-waste route.",
+    "source": "EcoSort AI demo knowledge base"
+  }
+]

@@ -1,0 +1,1 @@
+Review the EcoSort AI RAG workflow and knowledge base. Make sure matching rules show a source and unknown items do not receive fabricated rules.

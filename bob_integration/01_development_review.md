@@ -1,0 +1,1 @@
+Review the EcoSort AI project structure, Flask backend, frontend and RAG logic. Suggest concrete improvements for correctness, maintainability and usability.

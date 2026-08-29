@@ -1,0 +1,1 @@
+Test banana peel, plastic bottle, old mobile phone, used battery, food-stained paper and an unknown object. Report category, confidence, action, retrieved rule and safety.

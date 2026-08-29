@@ -1,0 +1,1 @@
+Review EcoSort AI for fairness, transparency, privacy, safety for batteries/e-waste, local-policy uncertainty and hallucination risk. Suggest fixes and tests.
